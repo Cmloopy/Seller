@@ -473,6 +473,9 @@ class ProductListActivity : AppCompatActivity() {
             dialogBinding.tvUnitProfitPreview.setTextColor(ContextCompat.getColor(this, colorRes))
         }
         updatePreview()
+        dialogBinding.etProductName.doAfterTextChanged {
+            dialogBinding.tilProductName.error = null
+        }
         dialogBinding.etCostPrice.doAfterTextChanged { updatePreview() }
         dialogBinding.etSellingPrice.doAfterTextChanged { updatePreview() }
 
@@ -516,6 +519,10 @@ class ProductListActivity : AppCompatActivity() {
                 if (name.isEmpty()) {
                     dialogBinding.tilProductName.error =
                         getString(R.string.error_product_name_required)
+                    valid = false
+                } else if (viewModel.isDuplicateProductName(name, existing?.id)) {
+                    dialogBinding.tilProductName.error =
+                        getString(R.string.error_product_name_duplicate)
                     valid = false
                 } else {
                     dialogBinding.tilProductName.error = null

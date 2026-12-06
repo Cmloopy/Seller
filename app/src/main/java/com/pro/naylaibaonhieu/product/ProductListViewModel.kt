@@ -22,6 +22,7 @@ import kotlinx.coroutines.launch
 data class ProductListUiState(
     val storeName: String = "",
     val products: List<ProductWithStats> = emptyList(),
+    val allProducts: List<ProductEntity> = emptyList(),
     val totalProductTypes: Int = 0,
     val totalRemainingQuantity: Int = 0,
     val totalImportValue: Long = 0L,
@@ -57,6 +58,7 @@ class ProductListViewModel(
         ProductListUiState(
             storeName = storeSummary?.name ?: "",
             products = filtered,
+            allProducts = allProducts.map { it.product },
             totalProductTypes = allProducts.size,
             totalRemainingQuantity = allProducts.sumOf { it.product.remainingQuantity },
             totalImportValue = allProducts.sumOf {
@@ -74,6 +76,14 @@ class ProductListViewModel(
 
     fun setSearchQuery(query: String) {
         searchQueryFlow.value = query
+    }
+
+    fun isDuplicateProductName(name: String, excludeProductId: Long? = null): Boolean {
+        val trimmed = name.trim()
+        if (trimmed.isEmpty()) return false
+        return uiState.value.allProducts.any {
+            it.id != excludeProductId && it.name.trim().equals(trimmed, ignoreCase = true)
+        }
     }
 
     fun createProduct(

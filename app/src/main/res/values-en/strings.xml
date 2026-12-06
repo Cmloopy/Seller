@@ -157,6 +157,7 @@
     <string name="dialog_edit_product_title">Edit item</string>
     <string name="btn_add_product_confirm">Add item</string>
     <string name="error_product_name_required">Enter item name</string>
+    <string name="error_product_name_duplicate">This item already exists</string>
     <string name="error_qty_non_negative">Quantity must be &gt;= 0</string>
     <string name="error_invalid_cost_price">Invalid cost price</string>
     <string name="product_action_view_image">View item photo</string>

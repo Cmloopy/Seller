@@ -145,7 +145,7 @@
     <string name="btn_restock">+ Nhập kho</string>
     <string name="product_photo_label">Ảnh sản phẩm (tùy chọn)</string>
     <string name="btn_take_photo">Chụp</string>
-    <string name="btn_pick_gallery">Thư viện</string>
+    <string name="btn_pick_gallery">Chọn</string>
     <string name="btn_remove_photo">Xóa ảnh đang chọn</string>
     <string name="hint_product_name">Tên hàng *</string>
     <string name="hint_product_qty_initial">Số lượng tồn kho *</string>
@@ -157,6 +157,7 @@
     <string name="dialog_edit_product_title">Sửa mặt hàng</string>
     <string name="btn_add_product_confirm">Thêm hàng</string>
     <string name="error_product_name_required">Nhập tên hàng</string>
+    <string name="error_product_name_duplicate">Đã tồn tại loại vật phẩm này rồi</string>
     <string name="error_qty_non_negative">Số lượng phải &gt;= 0</string>
     <string name="error_invalid_cost_price">Giá gốc không hợp lệ</string>
     <string name="product_action_view_image">Xem ảnh sản phẩm</string>

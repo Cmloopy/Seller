@@ -31,6 +31,11 @@ class ProductRepository(
         require(costPrice >= 0) { "Giá gốc không hợp lệ" }
         require(sellingPrice >= 0) { "Giá bán không hợp lệ" }
 
+        val isDuplicate = productDao.getProductsByStoreSync(storeId).any {
+            it.name.trim().equals(trimmedName, ignoreCase = true)
+        }
+        require(!isDuplicate) { "Đã tồn tại loại vật phẩm này rồi" }
+
         return productDao.insert(
             ProductEntity(
                 storeId = storeId,
@@ -57,6 +62,11 @@ class ProductRepository(
         require(remainingQuantity >= 0) { "Số lượng còn lại không được âm" }
         require(costPrice >= 0) { "Giá gốc không hợp lệ" }
         require(sellingPrice >= 0) { "Giá bán không hợp lệ" }
+
+        val isDuplicate = productDao.getProductsByStoreSync(product.storeId).any {
+            it.id != product.id && it.name.trim().equals(trimmedName, ignoreCase = true)
+        }
+        require(!isDuplicate) { "Đã tồn tại loại vật phẩm này rồi" }
 
         val soldAlready = (product.initialQuantity - product.remainingQuantity).coerceAtLeast(0)
         val updatedInitial = remainingQuantity + soldAlready
