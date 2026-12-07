@@ -95,17 +95,10 @@ class ProductAdapter(
                     )
                 }
             }
-
-            val unitProfitText = if (product.unitProfit >= 0) {
-                "+${CurrencyFormatter.format(product.unitProfit)}"
-            } else {
-                CurrencyFormatter.format(product.unitProfit)
-            }
             binding.tvProductPrices.text = context.getString(
                 R.string.product_prices_format,
                 CurrencyFormatter.format(product.costPrice),
-                CurrencyFormatter.format(product.sellingPrice),
-                unitProfitText
+                CurrencyFormatter.format(product.sellingPrice)
             )
 
             binding.tvProductSoldMeta.text = context.getString(

@@ -64,7 +64,7 @@
     <string name="col_profit">Lãi</string>
     <string name="empty_entries_title">Bảng ngày %1$s chưa có đơn bán</string>
     <string name="empty_entries_desc">Nhấn \'+ Ghi bán hàng\' bên dưới để nhập hàng bán. Trước 23:59 lưu vào bảng hôm nay, từ 00:00 tự tạo bảng ngày mới.</string>
-    <string name="sheet_footer_title">Tổng bảng %1$s (%2$d sp)</string>
+    <string name="sheet_footer_title">Tổng bảng %1$s</string>
     <string name="label_dt_short">DT: </string>
     <string name="label_profit_short">Lãi: </string>
     <string name="btn_add_sale">Ghi bán hàng</string>
@@ -129,7 +129,7 @@
     <string name="products_subtitle">Kho hàng hóa &amp; tồn kho</string>
     <string name="stock_summary_label">Mặt hàng / Còn</string>
     <string name="stock_summary_value">%1$d loại • %2$d sp</string>
-    <string name="total_import_label">Tổng nhập</string>
+    <string name="total_import_label">Tổng tồn kho</string>
     <string name="total_revenue_label">Tổng doanh thu</string>
     <string name="total_profit_label">Tổng lãi</string>
     <string name="product_types_count_format">Mặt hàng: %1$d</string>
@@ -139,7 +139,7 @@
     <string name="empty_products_desc">Nhấn \'Thêm mặt hàng\' để nhập tên hàng, ảnh, số lượng, giá gốc và giá bán.</string>
     <string name="btn_add_product_fab">Thêm mặt hàng</string>
     <string name="product_remaining_badge">Còn: %1$d</string>
-    <string name="product_prices_format">Gốc: %1$s • Bán: %2$s (%3$s/sp)</string>
+    <string name="product_prices_format">Gốc: %1$s • Bán: %2$s</string>
     <string name="product_sold_meta">Đã bán: %1$d / Tổng nhập: %2$d</string>
     <string name="product_rev_profit">DT: %1$s • Lãi: %2$s</string>
     <string name="btn_restock">+ Nhập kho</string>

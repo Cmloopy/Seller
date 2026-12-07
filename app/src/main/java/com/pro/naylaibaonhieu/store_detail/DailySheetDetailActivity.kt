@@ -184,8 +184,7 @@ class DailySheetDetailActivity : AppCompatActivity() {
                             getString(R.string.empty_entries_title, displayDate)
                         binding.tvSheetFooterTitle.text = getString(
                             R.string.sheet_footer_title,
-                            titleDate,
-                            state.totalQuantity
+                            titleDate
                         )
                         binding.tvSheetTotalRevenue.text =
                             CurrencyFormatter.format(state.totalRevenue)

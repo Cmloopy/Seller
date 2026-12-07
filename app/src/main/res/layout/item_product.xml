@@ -97,7 +97,7 @@
                     android:layout_marginTop="6dp"
                     android:textColor="@color/text_secondary"
                     android:textSize="13sp"
-                    tools:text="Gốc: 100.000 đ • Bán: 150.000 đ (+50.000 đ/sp)" />
+                    tools:text="Gốc: 100.000 đ • Bán: 150.000 đ" />
             </LinearLayout>
         </LinearLayout>
 

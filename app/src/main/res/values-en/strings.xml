@@ -64,7 +64,7 @@
     <string name="col_profit">Profit</string>
     <string name="empty_entries_title">No sales on %1$s yet</string>
     <string name="empty_entries_desc">Tap \'Record sale\' below to log an item sold. Sales before 23:59 stay in today\'s sheet; from 00:00 a new sheet is created automatically.</string>
-    <string name="sheet_footer_title">Sheet %1$s total (%2$d pcs)</string>
+    <string name="sheet_footer_title">Sheet %1$s total</string>
     <string name="label_dt_short">Rev: </string>
     <string name="label_profit_short">Profit: </string>
     <string name="btn_add_sale">Record sale</string>
@@ -129,7 +129,7 @@
     <string name="products_subtitle">Inventory &amp; stock tracking</string>
     <string name="stock_summary_label">Items / Left</string>
     <string name="stock_summary_value">%1$d items • %2$d pcs</string>
-    <string name="total_import_label">Total import</string>
+    <string name="total_import_label">Total remaining</string>
     <string name="total_revenue_label">Total revenue</string>
     <string name="total_profit_label">Total profit</string>
     <string name="product_types_count_format">Items: %1$d</string>
@@ -139,7 +139,7 @@
     <string name="empty_products_desc">Tap \'Add item\' to enter item name, photo, quantity, cost price, and selling price.</string>
     <string name="btn_add_product_fab">Add item</string>
     <string name="product_remaining_badge">Left: %1$d</string>
-    <string name="product_prices_format">Cost: %1$s • Sell: %2$s (%3$s/pc)</string>
+    <string name="product_prices_format">Cost: %1$s • Sell: %2$s</string>
     <string name="product_sold_meta">Sold: %1$d / Total stock: %2$d</string>
     <string name="product_rev_profit">Rev: %1$s • Profit: %2$s</string>
     <string name="btn_restock">+ Restock</string>

@@ -151,7 +151,7 @@
                     android:textColor="@color/text_secondary"
                     android:textSize="11sp"
                     android:textStyle="bold"
-                    tools:text="Tổng bảng 06/12/2026 (0 sp)" />
+                    tools:text="Tổng bảng 06/12/2026" />
 
                 <LinearLayout
                     android:id="@+id/layoutSheetStatsRow"

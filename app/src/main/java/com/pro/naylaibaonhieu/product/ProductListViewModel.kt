@@ -62,7 +62,7 @@ class ProductListViewModel(
             totalProductTypes = allProducts.size,
             totalRemainingQuantity = allProducts.sumOf { it.product.remainingQuantity },
             totalImportValue = allProducts.sumOf {
-                it.product.initialQuantity.toLong() * it.product.costPrice
+                it.product.remainingQuantity.toLong() * it.product.costPrice
             },
             totalRevenue = storeSummary?.totalRevenue ?: allProducts.sumOf { it.totalRevenue },
             totalProfit = storeSummary?.totalProfit ?: allProducts.sumOf { it.totalProfit },
